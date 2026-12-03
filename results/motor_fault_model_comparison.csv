@@ -1,4 +1,0 @@
-Model,Parameters,Best Validation Accuracy (%),Accuracy (%),Precision (%),Recall (%),F1 Score (%)
-MLP,74505,100.0,100.0,100.0,100.0,100.0
-Basic 1D CNN,523145,99.81,99.25,99.26,99.25,99.25
-Improved 1D CNN,45001,97.32,97.36,97.36,97.36,97.36
